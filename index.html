@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Privacy Policy • Field of Vision</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    :root {
+      --fg:#0b1f33; --muted:#5b6b7a; --bg:#f7f9fc; --card:#ffffff; --accent:#1a73e8;
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color:var(--fg); background:var(--bg); }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+    header { text-align:center; margin-bottom: 24px; }
+    h1 { font-size: 28px; margin: 8px 0 0; }
+    .card { background:var(--card); border-radius:16px; padding:24px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+    h2 { font-size: 20px; margin: 24px 0 8px; }
+    p, li { line-height:1.6; color:#22313f; }
+    small, .muted { color:var(--muted); }
+    a { color:var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 18px; margin: 0; }
+    footer { text-align:center; margin-top: 24px; color: var(--muted); font-size: 14px; }
+    .brand { display:flex; align-items:center; justify-content:center; gap:12px; color:var(--muted); font-weight:600; }
+    .pill { display:inline-block; padding:2px 10px; border-radius:999px; background:#e8f1ff; color:#174ea6; font-size:12px; margin-left:8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        Field of Vision
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last updated: 30 September 2025</p>
+    </header>
+
+    <main class="card" role="main">
+      <p><strong>Field of Vision (“FOV”)</strong> builds accessibility technology that helps blind and low-vision fans follow live sports. We design our iOS app to collect <em>no personal data</em>.</p>
+
+      <h2>What the iOS app collects</h2>
+      <p><strong>Nothing.</strong> The FOV iOS app does not collect, track, or share personal information. We do not use analytics, advertising identifiers, or third-party SDKs for tracking.</p>
+
+      <h2>On-device processing</h2>
+      <ul>
+        <li><strong>Bluetooth &amp; NFC</strong> are used only to connect your phone to your FOV device. Nearby device IDs and tag data are processed in memory to establish a connection and are not uploaded to FOV.</li>
+        <li><strong>Audio</strong> is generated on-device to provide spatial guidance during a match. No microphone access is required.</li>
+        <li><strong>Network</strong> connections stream live ball-position data from FOV servers to your device. We do not attach this to your identity.</li>
+      </ul>
+
+      <h2>What the website collects</h2>
+      <p>Our website (<code>fov.ie</code> and subdomains) may record standard server logs (e.g., IP address, browser type, basic request information) for security and reliability. We do not use these logs to identify you or for advertising.</p>
+
+      <h2>Children’s privacy</h2>
+      <p>Our products are designed for general audiences and do not target children. We do not knowingly collect personal data from children.</p>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>You can use the app without creating an account or providing personal details.</li>
+        <li>You may disable Bluetooth/NFC in system settings, though core functionality may be limited.</li>
+      </ul>
+
+      <h2>Contact us</h2>
+      <p>If you have questions about this policy, please contact us at <a href="mailto:info@fov.ie">info@fov.ie</a>.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We may update this page to reflect product or legal changes. We’ll revise the “Last updated” date above when we do.</p>
+
+      <p class="muted"><span class="pill">Summary</span> The FOV iOS app collects no personal data, uses no analytics, and shares nothing with third parties. Bluetooth/NFC are used solely for device connectivity; audio is generated on-device.</p>
+    </main>
+
+    <footer>
+      © <span id="y"></span> Field of Vision
+    </footer>
+  </div>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
